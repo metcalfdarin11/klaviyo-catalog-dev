@@ -1,0 +1,11 @@
+[
+  {
+    "$id": "TEST-AHSCA-1411371",
+    "$title": "LG Stacking Kit (KSTK1) - Silver",
+    "$description": "LG washer and dryer stacking kit.",
+    "$price": 79.99,
+    "$link": "https://ashley-homestores-in-canada.myshopify.com/products/lg-stacking-kit-kstk1-silver",
+    "$image_link": "https://assets.dufresne.ca/image/upload/e_trim/w_2048,h_2048,c_pad/v1566492351/products/LGA/KSTK1.AKREEUS/images/1.jpg",
+    "categories": ["TDG_DEV_TEST"]
+  }
+]
